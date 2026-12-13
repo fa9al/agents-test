@@ -28,11 +28,7 @@ def main(argv=None) -> int:
     ``--to f`` treats the input as Celsius and converts to Fahrenheit.
     """
     parser = argparse.ArgumentParser(
-        description=(
-            "Convert a temperature between Celsius (C) and Fahrenheit (F). "
-            "Use --to c to convert a Fahrenheit value to Celsius, "
-            "and --to f to convert a Celsius value to Fahrenheit."
-        )
+        description="Convert a temperature between Celsius and Fahrenheit."
     )
     parser.add_argument(
         "temperature",
