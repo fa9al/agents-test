@@ -42,6 +42,13 @@ class TestConversions(unittest.TestCase):
                 celsius_to_fahrenheit(fahrenheit_to_celsius(value)), value
             )
 
+    def test_invalid_input_raises_type_error(self):
+        """Passing a non-numeric string should raise a TypeError."""
+        with self.assertRaises(TypeError):
+            celsius_to_fahrenheit("invalid")
+        with self.assertRaises(TypeError):
+            fahrenheit_to_celsius("invalid")
+
 
 if __name__ == "__main__":
     unittest.main()
